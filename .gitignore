@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+id_*
+authorized_keys
+known_hosts*
+*.pem
+*.key
+*-kindle-portrait.png
+*-kindle-landscape.png
